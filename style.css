@@ -1,0 +1,230 @@
+/* ============================================================
+   TechPulse – main stylesheet
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Dancing+Script:wght@700&family=Lobster&family=Courier+Prime:ital@0;1&family=Oswald:wght@200;400&display=swap');
+
+/* ---- reset ---- */
+*, *::before, *::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ---- base ---- */
+body {
+    font-family: 'Courier Prime', monospace;
+    font-size: 11px;
+    line-height: 1.1;
+    color: #a0a0a0;
+    background-color: #ffffff;
+}
+
+/* ---- navigation ---- */
+header {
+    background: #ffffff;
+    border-bottom: 1px solid #eeeeee;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 40px;
+}
+
+.logo {
+    font-family: 'Dancing Script', cursive;
+    font-size: 40px;
+    color: #222222;
+    letter-spacing: -0.12em;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 32px;
+    font-family: 'Oswald', sans-serif;
+    font-size: 9px;
+    text-transform: uppercase;
+    letter-spacing: 0.45em;
+}
+
+nav a {
+    text-decoration: none;
+    color: #c5c5c5;
+}
+
+nav a:hover {
+    color: #999999;
+}
+
+/* ---- article meta ---- */
+.article-meta {
+    display: flex;
+    gap: 24px;
+    margin-bottom: 10px;
+    font-family: 'Lobster', cursive;
+    font-size: 8px;
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+}
+
+.category {
+    color: #cccccc;
+}
+
+.date {
+    color: #cccccc;
+}
+
+/* ---- headline ---- */
+h1 {
+    font-family: 'Pacifico', cursive;
+    font-size: 16px;
+    line-height: 1.05;
+    letter-spacing: -0.06em;
+    color: #9a9a9a;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+/* ---- byline ---- */
+.byline {
+    font-family: 'Lobster', cursive;
+    font-size: 8px;
+    letter-spacing: 0.38em;
+    color: #c8c8c8;
+    text-transform: uppercase;
+    margin-bottom: 28px;
+}
+
+/* ---- article layout ---- */
+main {
+    padding: 36px 40px;
+}
+
+.article-layout {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+}
+
+/* ---- body text ---- */
+.article-body {
+    flex: 1;
+}
+
+.article-body p {
+    font-family: 'Courier Prime', monospace;
+    font-size: 11px;
+    line-height: 1.15;
+    letter-spacing: -0.03em;
+    text-align: justify;
+    color: #a0a0a0;
+    margin-bottom: 8px;
+}
+
+/* ---- subheadings ---- */
+h2 {
+    font-family: 'Dancing Script', cursive;
+    font-size: 13px;
+    color: #b5b5b5;
+    letter-spacing: -0.04em;
+    margin: 18px 0 6px;
+}
+
+/* ---- pull quote ---- */
+.pull-quote {
+    font-family: 'Oswald', sans-serif;
+    font-size: 9px;
+    font-style: italic;
+    line-height: 1.1;
+    color: #cccccc;
+    border-left: 2px solid #e0e0e0;
+    padding: 8px 16px;
+    margin: 12px 0;
+    letter-spacing: 0.01em;
+}
+
+/* ---- sidebar ---- */
+.sidebar {
+    width: 240px;
+    flex-shrink: 0;
+    font-family: 'Pacifico', cursive;
+    font-size: 10px;
+    color: #b0b0b0;
+}
+
+h3 {
+    font-family: 'Courier Prime', monospace;
+    font-size: 11px;
+    letter-spacing: 0.5em;
+    text-transform: uppercase;
+    color: #c0c0c0;
+    margin-bottom: 10px;
+}
+
+.related-list {
+    list-style: none;
+    margin-bottom: 28px;
+}
+
+.related-list li {
+    margin-bottom: 6px;
+    line-height: 1.1;
+    letter-spacing: -0.03em;
+}
+
+.related-list a {
+    color: #b8b8b8;
+    text-decoration: none;
+}
+
+.related-list a:hover {
+    color: #999999;
+}
+
+/* ---- newsletter block ---- */
+.sidebar-newsletter p {
+    font-family: 'Courier Prime', monospace;
+    font-size: 9px;
+    line-height: 1.15;
+    color: #c5c5c5;
+    margin-bottom: 10px;
+}
+
+.sidebar-newsletter input {
+    font-family: 'Dancing Script', cursive;
+    font-size: 11px;
+    color: #aaaaaa;
+    border: 1px solid #dddddd;
+    padding: 5px 8px;
+    width: 100%;
+    margin-bottom: 6px;
+    outline: none;
+}
+
+.sidebar-newsletter button {
+    font-family: 'Lobster', cursive;
+    font-size: 8px;
+    letter-spacing: 0.32em;
+    text-transform: uppercase;
+    background: #e8e8e8;
+    color: #c5c5c5;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    width: 100%;
+}
+
+/* ---- footer ---- */
+footer {
+    padding: 18px 40px;
+    background: #f5f5f5;
+    font-family: 'Courier Prime', monospace;
+    font-size: 7px;
+    letter-spacing: 0.22em;
+    color: #d0d0d0;
+    text-align: center;
+}
